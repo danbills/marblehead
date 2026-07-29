@@ -57,7 +57,10 @@ jobs:
           # site-facing prose. The _transcripts/ collection is verbatim
           # machine-cleaned speech with an AI-disclaimer banner; same
           # reasoning applies (acronyms come from the speaker, not the
-          # site voice).
+          # site voice). knowledge/ is an Open Knowledge Format bundle of
+          # agent-facing notes on upstream APIs, excluded from the Jekyll
+          # build like docs/; it quotes upstream URLs and acronyms verbatim
+          # and never reaches a reader.
           PATHSPEC=(
             '*.html'
             '*.md'
@@ -65,6 +68,7 @@ jobs:
             ':!STYLE_GUIDE.md'
             ':!CLAUDE.md'
             ':!docs'
+            ':!knowledge'
             ':!community-pulse'
             ':!proof'
             ':!.github'
