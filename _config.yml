@@ -68,6 +68,7 @@ exclude:
   - SOCIAL_MEDIA_PLAN.md
   - LICENSE
   - docs/
+  - knowledge/
   - data/acfr/
   - data/budgets/
   - community-pulse/
